@@ -1,0 +1,12 @@
+Page { background-color: #ffffff; color: #222222; }
+.group { font-size: 14; font-weight: bold; color: #666666; margin: 20 16 4 16; }
+.row { font-size: 16; padding: 12 16; border-bottom-width: 1; border-bottom-color: #eeeeee; }
+.case { padding: 12 8; }
+.title { font-size: 20; font-weight: bold; margin: 0 4 4 4; }
+.text { font-size: 14; color: #444444; margin: 2 4; }
+.expect { font-size: 14; font-weight: bold; margin: 8 4; }
+.head { font-size: 12; font-weight: bold; text-align: center; height: 34; }
+.status { font-size: 11; color: #666666; text-align: center; height: 48; }
+.stage { border-width: 1; border-color: #cccccc; }
+.button { background-color: #222222; color: #ffffff; font-size: 15; margin: 6 4; padding: 8; border-radius: 8; height: 44; }
+.nav { padding: 0 4 12 4; }

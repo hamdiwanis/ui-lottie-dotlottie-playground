@@ -1,0 +1,31 @@
+{
+  "name": "ui-lottie-dotlottie-playground",
+  "description": "Tries every dotLottie feature in @nativescript-community/ui-lottie, on iOS and Android",
+  "main": "app/app.ts",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "ios": "ns run ios",
+    "android": "ns run android",
+    "files": "node scripts/make-files.mjs",
+    "check:ios": "node scripts/check.mjs ios",
+    "check:android": "node scripts/check.mjs android",
+    "report": "node scripts/report.mjs"
+  },
+  "dependencies": {
+    "@nativescript-community/ui-lottie": "6.1.0",
+    "@nativescript/core": "~9.1.0",
+    "nativescript-dotlottie": "0.2.0"
+  },
+  "devDependencies": {
+    "@nativescript/android": "9.1.3",
+    "@nativescript/ios": "9.1.1",
+    "@nativescript/types": "~9.0.0",
+    "@nativescript/webpack": "~5.0.25",
+    "fflate": "^0.8.4",
+    "nativescript": "~9.1.2",
+    "sharp": "^0.35.6",
+    "typescript": "~6.0.0"
+  }
+}

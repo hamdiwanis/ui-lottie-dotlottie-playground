@@ -1,0 +1,2571 @@
+{
+ "json": {
+  "title": "Plain Lottie JSON",
+  "group": "The file",
+  "about": "The baseline: no .lottie container.",
+  "file": "plain.json",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "yes",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v1": {
+  "title": "v1 file",
+  "group": "The file",
+  "about": "One animation in animations/.",
+  "file": "v1.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "yes",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v2": {
+  "title": "v2 file",
+  "group": "The file",
+  "about": "One animation in a/.",
+  "file": "v2.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "yes",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v1-path": {
+  "title": "v1 file from an absolute path",
+  "group": "The file",
+  "about": "The way a downloaded file is opened.",
+  "file": "v1.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v1-multi": {
+  "title": "v1 file with three animations",
+  "group": "The file",
+  "about": "Red, blue, green. The first one is the default.",
+  "file": "v1-multi.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v2-multi": {
+  "title": "v2 file with three animations",
+  "group": "The file",
+  "about": "Red, blue, green. The first one is the default.",
+  "file": "v2-multi.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v2-initial": {
+  "title": "Initial animation",
+  "group": "The file",
+  "about": "manifest.initial.animation picks the blue one.",
+  "file": "v2-initial.lottie",
+  "loaded": {
+   "expected": "Blue box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "by-id": {
+  "title": "Choose an animation by ID",
+  "group": "The file",
+  "about": "Switch to the animation called \"green\".",
+  "file": "v2-multi.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Show \"green\"",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v1-image": {
+  "title": "Image in a v1 file",
+  "group": "The file",
+  "about": "A PNG in images/.",
+  "file": "v1-image.lottie",
+  "loaded": {
+   "expected": "Red image",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "yes",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v2-image": {
+  "title": "Image in a v2 file",
+  "group": "The file",
+  "about": "A PNG in i/.",
+  "file": "v2-image.lottie",
+  "loaded": {
+   "expected": "Red image",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "yes",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v2-font": {
+  "crash": {
+   "ui-lottie": "java.lang.RuntimeException: Font asset not found fonts/PlaygroundBlock.ttf"
+  },
+  "title": "Font in a v2 file",
+  "group": "The file",
+  "about": "The letter A in a font from f/, where A is a solid square.",
+  "file": "v2-font.lottie",
+  "loaded": {
+   "expected": "Red square",
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "crash",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "v2-background": {
+  "title": "Background colour",
+  "group": "The file",
+  "about": "manifest background: blue, as the number the spec asks for.",
+  "file": "v2-background.lottie",
+  "loaded": {
+   "expected": "Red box on blue",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "no"
+  }
+ },
+ "v1-playback": {
+  "title": "v1 playback settings",
+  "group": "The file",
+  "about": "The manifest says play once, backwards, so it ends on red.",
+  "file": "v1-playback.lottie",
+  "loaded": {
+   "expected": "Ends on red",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "no",
+   "lottiefiles": "no"
+  }
+ },
+ "theme-file": {
+  "title": "File that contains themes",
+  "group": "Themes",
+  "about": "Two themes in the file, none applied.",
+  "file": "theme-file.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-initial": {
+  "title": "Initial theme",
+  "group": "Themes",
+  "about": "manifest initialTheme is \"green\".",
+  "file": "theme-initial.lottie",
+  "loaded": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-switch": {
+  "title": "Switch theme (Color rule)",
+  "group": "Themes",
+  "about": "Apply the theme \"blue\" while playing.",
+  "file": "theme-file.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"blue\"",
+  "done": {
+   "expected": "Blue box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-scalar": {
+  "title": "Scalar rule",
+  "group": "Themes",
+  "about": "A theme with a Scalar rule, applied while playing.",
+  "file": "theme-scalar.lottie",
+  "loaded": {
+   "expected": "Nothing (opacity 0)",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Red box (opacity 100)",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-position": {
+  "title": "Position rule",
+  "group": "Themes",
+  "about": "A theme with a Position rule, applied while playing.",
+  "file": "theme-position.lottie",
+  "loaded": {
+   "expected": "Red bar on the left",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Red bar on the right",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "white",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "white",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "white",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-vector": {
+  "title": "Vector rule",
+  "group": "Themes",
+  "about": "A theme with a Vector rule, applied while playing.",
+  "file": "theme-vector.lottie",
+  "loaded": {
+   "expected": "Small red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "white",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Full size red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-gradient": {
+  "title": "Gradient rule",
+  "group": "Themes",
+  "about": "A theme with a Gradient rule, applied while playing.",
+  "file": "theme-gradient.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Blue to green gradient",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-image": {
+  "title": "Image rule",
+  "group": "Themes",
+  "about": "A theme with a Image rule, applied while playing.",
+  "file": "theme-image.lottie",
+  "loaded": {
+   "expected": "Red image",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Blue image",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-text": {
+  "title": "Text rule",
+  "group": "Themes",
+  "about": "A theme with a Text rule, applied while playing.",
+  "file": "theme-text.lottie",
+  "loaded": {
+   "expected": "Nothing (an empty letter)",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "white",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Blue square (the letter A)",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "theme-keyframes": {
+  "title": "Animated Color rule",
+  "group": "Themes",
+  "about": "A theme with a Animated Color rule, applied while playing.",
+  "file": "theme-keyframes.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Apply theme \"on\"",
+  "done": {
+   "expected": "Purple box (from keyframes)",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "purple",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "purple",
+     "grey"
+    ],
+    "seen": [
+     "purple",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "purple",
+     "grey"
+    ],
+    "seen": [
+     "purple",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "slot-default": {
+  "title": "Slot defaults",
+  "group": "Slots",
+  "about": "The slot says green, the shape itself says red. The slot wins.",
+  "file": "slots.json",
+  "loaded": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "slot-set": {
+  "title": "Set a slot at runtime",
+  "group": "Slots",
+  "about": "Set the colour slot \"box\" to blue from code.",
+  "file": "slots.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Set slot \"box\" to blue",
+  "done": {
+   "expected": "Blue box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "keypath": {
+  "title": "Recolour by keypath",
+  "group": "Slots",
+  "about": "ui-lottie's own way to recolour: setColor on box|group|fill, in a plain JSON file.",
+  "file": "plain.json",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Recolour to blue",
+  "done": {
+   "expected": "Blue box",
+   "ui-lottie": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "yes",
+   "js-layer": "yes",
+   "lottiefiles": "no"
+  }
+ },
+ "sm-file": {
+  "title": "File that contains a state machine",
+  "group": "State machines",
+  "about": "The state machine is in the file but not started.",
+  "file": "sm-file.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-initial": {
+  "title": "Initial state machine",
+  "group": "State machines",
+  "about": "manifest.initial.stateMachine starts it. It opens in the state \"blue\".",
+  "file": "sm-initial.lottie",
+  "loaded": {
+   "expected": "Stays on blue",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-numeric": {
+  "title": "Numeric input",
+  "group": "State machines",
+  "about": "step = 1 shows blue, step = 2 shows green.",
+  "file": "sm-numeric.lottie",
+  "loaded": {
+   "expected": "Blue box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Set step to 2",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-guards": {
+  "title": "Boolean and string inputs",
+  "group": "State machines",
+  "about": "Needs ready = true and mode = \"go\".",
+  "file": "sm-guards.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Set both inputs",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-event": {
+  "title": "Event input",
+  "group": "State machines",
+  "about": "The event \"next\" moves it on.",
+  "file": "sm-event.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Fire \"next\"",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-tap": {
+  "title": "Tap on a layer",
+  "group": "State machines",
+  "about": "A Click interaction on the layer \"box\".",
+  "file": "sm-tap.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Tap each box",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-complete": {
+  "title": "On complete",
+  "group": "State machines",
+  "about": "Plays red once, then moves to green by itself.",
+  "file": "sm-complete.lottie",
+  "loaded": {
+   "expected": "Ends on green",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-theme": {
+  "title": "Action: set theme",
+  "group": "State machines",
+  "about": "Entering the next state applies a theme.",
+  "file": "sm-theme.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Fire \"next\"",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-custom": {
+  "title": "Action: event to the app",
+  "group": "State machines",
+  "about": "Entering the next state sends \"paint\" to the app, which paints the background blue.",
+  "file": "sm-custom.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Fire \"next\"",
+  "done": {
+   "expected": "Green box on blue",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "blue",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "blue",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ },
+ "sm-tween": {
+  "title": "Tweened transition",
+  "group": "State machines",
+  "about": "Blends from red to green over 0.4 seconds. The check only sees the end state.",
+  "file": "sm-tween.lottie",
+  "loaded": {
+   "expected": "Red box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": ""
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "red",
+     "grey"
+    ],
+    "seen": [
+     "red",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "action": "Fire \"next\"",
+  "done": {
+   "expected": "Green box",
+   "ui-lottie": {
+    "pass": false,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "white",
+     "white"
+    ],
+    "status": "no API for this"
+   },
+   "js-layer": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   },
+   "lottiefiles": {
+    "pass": true,
+    "wanted": [
+     "green",
+     "grey"
+    ],
+    "seen": [
+     "green",
+     "grey"
+    ],
+    "status": ""
+   }
+  },
+  "verdict": {
+   "ui-lottie": "no",
+   "js-layer": "yes",
+   "lottiefiles": "yes"
+  }
+ }
+}

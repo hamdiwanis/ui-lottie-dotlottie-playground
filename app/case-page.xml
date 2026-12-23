@@ -1,0 +1,10 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatedTo="onNavigatedTo">
+  <ActionBar title="Case" id="bar" />
+  <GridLayout rows="*, auto">
+    <ScrollView><StackLayout id="content" class="case" /></ScrollView>
+    <GridLayout row="1" columns="*, *" class="nav">
+      <Button text="Previous" tap="onPrevious" class="button" />
+      <Button col="1" text="Next" tap="onNext" class="button" />
+    </GridLayout>
+  </GridLayout>
+</Page>
